@@ -44,8 +44,26 @@ export default function ProjectDetail() {
         </Typography>
       </Box>
 
-      {project.image && (
-        <Box component="img" src={project.image} alt="" sx={{ width: "100%", borderRadius: 3 }} />
+      {(project.image || (project.images && project.images.length > 0)) && (
+        <Stack spacing={2}>
+          {project.image && (
+            <Box component="img" src={project.image} alt="" sx={{ width: "100%", borderRadius: 3 }} />
+          )}
+          {project.images && project.images.length > 0 && (
+            <Grid container spacing={2}>
+              {project.images.map((src) => (
+                <Grid key={src} size={{ xs: 12, sm: 6 }}>
+                  <Box
+                    component="img"
+                    src={src}
+                    alt=""
+                    sx={{ width: "100%", borderRadius: 3, display: "block" }}
+                  />
+                </Grid>
+              ))}
+            </Grid>
+          )}
+        </Stack>
       )}
 
       <Paper variant="outlined" sx={{ p: { xs: 3, md: 4 } }}>

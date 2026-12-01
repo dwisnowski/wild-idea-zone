@@ -181,32 +181,44 @@ Climb the tournament ladder or take a quick race, and spend the microchips you e
   {
     slug: "kernelchaos",
     title: "KernelChaos",
-    tagline: "Family games over the internet — shared Boggle boards, short join codes, and a TV-friendly lobby.",
-    description: `KernelChaos is a Wild Idea Zone hub for family games you play across phones and the living-room screen. The first title is multiplayer Boggle: one person creates a room, everyone joins with a four-character code or QR link and a display name, then the host picks a 4×4, 5×5, or 6×6 board and starts the countdown.
+    tagline: "Family Boggle across phones and the TV — short join codes, chaos scoring, and a living-room spectator screen.",
+    description: `KernelChaos is a browser hub for family games you play from different couches and different networks. The first title is multiplayer Boggle: create a room, share a four-character code or QR link, pick a display name, and you are in — no accounts, no install.
 
-All players see the same letters and the same three-minute clock. Drag adjacent tiles to find words; scores tally at the end and a winner (or tie) is awarded. Sound cues celebrate longer words and warn when time is nearly up.`,
+The host chooses a 4×4, 5×5, or 6×6 board and a 60-, 90-, or 120-second round. Everyone sees the same letters and the same clock. Drag adjacent tiles to spell words; the server checks paths, dictionary validity, and scores.
+
+Chaos scoring piles on bonuses for length, winding or straight paths, unique finds, speed, clutch timing, rare letters, and board coverage, with badges and sound cues as you go. A dedicated TV spectator view keeps the living-room screen honest mid-round — word counts and anonymous Chaos hits only — then reveals rankings, length pies, and a cloud of long words nobody found. A Hall of Fame tracks global records across rooms.`,
     highlights: [
       {
-        title: "Shared sessions",
-        text: "Durable Object rooms with live lobbies, QR join links, and host-controlled board size.",
+        title: "Shared rooms",
+        text: "Four-character codes and QR links drop phones into the same lobby; the host sets board size and round length.",
       },
       {
-        title: "Drag Boggle",
-        text: "Finger-drag adjacent letters on 4×4, 5×5, or 6×6 boards with classic length scoring.",
+        title: "Chaos scoring",
+        text: "Length is only the start — path shape, uniqueness, speed, clutch timing, rare letters, and coverage stack bonus badges.",
       },
       {
-        title: "Phone and TV",
-        text: "Large touch targets on phones; oversized room code and QR when the host screen is on a TV.",
+        title: "Phone play",
+        text: "Large touch targets and drag-to-select on 4×4, 5×5, or 6×6 boards, with Web Audio cues as words land.",
       },
       {
-        title: "Sound cues",
-        text: "Web Audio feedback for word length, countdown, and the last five seconds of the round.",
+        title: "TV spectator",
+        text: "A living-room layout shows the board, timer, word counts, and anonymous Chaos hits while scores stay hidden until results.",
+      },
+      {
+        title: "Round results",
+        text: "Winner banners, ranked scores, word-length pies, a missed-word cloud, and a Hall of Fame for global records.",
       },
     ],
     tags: ["games", "multiplayer", "web", "family"],
     status: "building",
     subdomain: "kernelchaos",
     repoUrl: "https://github.com/dwisnowski/KernelChaos",
+    image: "/projects/kernelchaos/lobby.jpg",
+    images: [
+      "/projects/kernelchaos/phone-play.jpg",
+      "/projects/kernelchaos/tv-play.jpg",
+      "/projects/kernelchaos/tv-results.jpg",
+    ],
   },
   {
     slug: "music-mind",
