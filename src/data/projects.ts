@@ -266,6 +266,40 @@ Listen plays the score with optional player-piano MIDI so the instrument sounds 
     featured: true,
   },
   {
+    slug: "inkboard",
+    title: "Inkboard",
+    tagline: "A pen-and-touch month calendar for a big Windows studio screen: write with the stylus, stamp icons and labels with your finger.",
+    description: `Inkboard is a wall calendar for a large touchscreen that also has a pen. Leave Auto mode on: the pen always lays down pressure-aware ink on a day cell, and a finger stamp places the selected icon. Switch to Label to tap a day and drop a short text note.
+
+Everything lives in the browser on that machine — strokes, stickers, and labels persist in localStorage — so the studio PC keeps the board without an account or cloud sync. Erase, undo, clear a day, and drag stickers or labels when you rearrange the month.
+
+It is a Wild Idea Zone project hosted on Cloudflare Workers at inkboard.wildideazone.com, gated with Cloudflare Access for the household.`,
+    highlights: [
+      {
+        title: "Pen ink",
+        text: "Pointer Events treat the stylus as ink, with pressure-aware strokes on each day cell.",
+      },
+      {
+        title: "Touch icons and labels",
+        text: "Fingers stamp calendar icons and place short text labels; drag to move, double-tap to remove.",
+      },
+      {
+        title: "Auto input mode",
+        text: "Default mode keeps pen writing and touch placing so the wall display needs almost no mode switching.",
+      },
+      {
+        title: "Local persistence",
+        text: "The month board saves in the browser on the studio computer — no account required.",
+      },
+    ],
+    tags: ["calendar", "pen", "touch", "web", "studio"],
+    status: "live",
+    subdomain: "inkboard",
+    repoUrl: "https://github.com/dwisnowski/inkboard",
+    image: "/projects/inkboard/calendar.jpg",
+    featured: true,
+  },
+  {
     slug: "perfectpark",
     title: "PerfectPark",
     tagline: "ESP32 garage parking sensors plus a dad-friendly guide to building software with Grok Build (formerly Cursor) on Windows or Mac.",
