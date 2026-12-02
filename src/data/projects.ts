@@ -268,14 +268,14 @@ Listen plays the score with optional player-piano MIDI so the instrument sounds 
   {
     slug: "perfectpark",
     title: "PerfectPark",
-    tagline: "ESP32 garage parking sensors plus a dad-friendly guide to building software with Cursor AI on Windows or Mac.",
-    description: `PerfectPark watches ultrasonic sensors on an ESP32-S3 and serves a live parking dashboard on your home Wi-Fi. The repo also ships a static teaching site that walks a non-developer through Cursor basics, staged rebuild prompts, and safe “add a feature” requests.
+    tagline: "ESP32 garage parking sensors plus a dad-friendly guide to building software with Grok Build (formerly Cursor) on Windows or Mac.",
+    description: `PerfectPark watches ultrasonic sensors on an ESP32-S3 and serves a live parking dashboard on your home Wi-Fi. The repo also ships a static teaching site that walks a non-developer through Grok Build basics (the AI coding app formerly named Cursor), staged rebuild prompts, and safe “add a feature” requests.
 
 The hardware path covers multi-spot HC-SR04 sensing, captive-portal Wi-Fi setup, a JSON status API, and LAN OTA updates. The guide path is dual-platform: every install, build, flash, and serial step shows Windows and Mac commands side by side.`,
     highlights: [
       {
         title: "AI teaching guide",
-        text: "Copy-paste Cursor prompts to scaffold, rebuild, and extend the project without memorizing every file.",
+        text: "Copy-paste Grok Build prompts to scaffold, rebuild, and extend the project without memorizing every file.",
       },
       {
         title: "Windows and Mac",
