@@ -265,6 +265,42 @@ Listen plays the score with optional player-piano MIDI so the instrument sounds 
     ],
     featured: true,
   },
+  {
+    slug: "perfectpark",
+    title: "PerfectPark",
+    tagline: "ESP32 garage parking sensors plus a dad-friendly guide to building software with Cursor AI on Windows or Mac.",
+    description: `PerfectPark watches ultrasonic sensors on an ESP32-S3 and serves a live parking dashboard on your home Wi-Fi. The repo also ships a static teaching site that walks a non-developer through Cursor basics, staged rebuild prompts, and safe “add a feature” requests.
+
+The hardware path covers multi-spot HC-SR04 sensing, captive-portal Wi-Fi setup, a JSON status API, and LAN OTA updates. The guide path is dual-platform: every install, build, flash, and serial step shows Windows and Mac commands side by side.`,
+    highlights: [
+      {
+        title: "AI teaching guide",
+        text: "Copy-paste Cursor prompts to scaffold, rebuild, and extend the project without memorizing every file.",
+      },
+      {
+        title: "Windows and Mac",
+        text: "Makefile targets and guide commands stay paired so dad never has to translate Mac-only steps.",
+      },
+      {
+        title: "Live garage dashboard",
+        text: "Phone-friendly status cards poll /api/status for empty, approaching, parked, and too-close states.",
+      },
+      {
+        title: "Home Wi-Fi setup",
+        text: "First-boot captive portal joins the house network and advertises the dashboard over mDNS.",
+      },
+      {
+        title: "LAN OTA",
+        text: "Trusted-network firmware and dashboard uploads after the first USB flash.",
+      },
+    ],
+    tags: ["esp32", "iot", "education", "ai", "garage", "sensors"],
+    status: "live",
+    subdomain: "perfectpark",
+    repoUrl: "https://github.com/dwisnowski/PerfectPark",
+    image: "/projects/perfectpark/guide.jpg",
+    featured: true,
+  },
 ];
 
 export function projectUrl(project: Project): string | undefined {
