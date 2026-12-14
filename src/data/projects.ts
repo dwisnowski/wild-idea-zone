@@ -301,6 +301,34 @@ The hardware path covers multi-spot HC-SR04 sensing, captive-portal Wi-Fi setup,
     image: "/projects/perfectpark/guide.jpg",
     featured: true,
   },
+  {
+    slug: "multiball-manor",
+    title: "Multiball Manor",
+    tagline:
+      "A browser pinball cabinet collection: multi-level playfields, Magnific artwork, and HID gamepads for flippers and rumble.",
+    description: `Multiball Manor is a web pinball workshop. Each machine is defined as JSON under public/machines/: layers, ramps, wireforms, bumpers, kickers, and magnets. Matter.js drives the physics; art comes from Magnific prompt packs per theme.
+
+Play in Chrome or Edge with keyboard or a standard USB gamepad. The collection gallery links back to the Wild Idea Zone hub; future themes drop in as new machine folders.`,
+    highlights: [
+      {
+        title: "Machine collection",
+        text: "Data-driven tables you can add without rewriting code — clone a Stern-style template and swap Magnific art.",
+      },
+      {
+        title: "Multi-level playfields",
+        text: "Ramp transfers move the ball between main and upper levels like modern Stern layouts.",
+      },
+      {
+        title: "HID-ready",
+        text: "Gamepad buttons map to flippers and launch; rumble fires on bumpers, launch, and drain.",
+      },
+    ],
+    tags: ["games", "pinball", "magnific", "hid", "matter-js"],
+    status: "building",
+    subdomain: "multiball",
+    repoUrl: "https://github.com/dwisnowski/Multiball-Manor",
+    featured: true,
+  },
 ];
 
 export function projectUrl(project: Project): string | undefined {
