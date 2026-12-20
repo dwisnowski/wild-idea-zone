@@ -326,6 +326,188 @@ Play in Chrome or Edge with keyboard or a standard USB gamepad. The collection g
     subdomain: "multiball",
     repoUrl: "https://github.com/dwisnowski/Multiball-Manor",
   },
+  {
+    slug: "optimus-maximus-primimus",
+    title: "Optimus Maximus Primimus",
+    tagline:
+      "Primes on a linear chart with brush zoom, slope fits, Ulam spiral, Goldbach comet, gap melody, and a toy RSA lock.",
+    description: `A single-page browser lab for playing with the first N primes (up to 2,000). Plot pₙ or the gaps between neighbors, drag across either chart to zoom a window of indices, and compare global versus window slope lines — least squares, endpoints, Theil–Sen, or classical approximations from the prime number theorem.
+
+Below the main chart, an Ulam spiral lights up primes on a square grid, a Goldbach “comet” counts two-prime sums for even numbers, Web Audio turns gaps into a melody tied to your zoom window, and a tiny RSA demo walks through encrypting a message with modulus 33. The app ships as static assets on a Cloudflare Worker at primes.wildideazone.com.`,
+    highlights: [
+      {
+        title: "Brush-to-zoom charts",
+        text: "Value or gap series with paired residual view; slopes refit to the selected index window.",
+      },
+      {
+        title: "Slope algorithms",
+        text: "OLS, endpoints, Theil–Sen, n ln n, and Cipolla curves with live equations and footnotes.",
+      },
+      {
+        title: "Ulam spiral",
+        text: "Square spiral layout with glowing primes, hover readout, and particle motion on the diagonals.",
+      },
+      {
+        title: "Goldbach comet",
+        text: "Partition counts for even integers, color-coded by residue mod 6.",
+      },
+      {
+        title: "Gap melody",
+        text: "Larger gaps play higher notes from the chart window or full N via Web Audio.",
+      },
+      {
+        title: "Tiny RSA lock",
+        text: "p = 3, q = 11, modulus 33 — stepped encrypt/decrypt on a mod-33 ring with a leak note for small n.",
+      },
+    ],
+    tags: ["mathematics", "primes", "visualization", "web-audio", "education", "cloudflare-workers"],
+    status: "building",
+    subdomain: "primes",
+    repoUrl: "https://github.com/dwisnowski/optimus-maximus-primimus",
+    image: "/projects/optimus-maximus-primimus/chart.jpg",
+  },
+  {
+    slug: "ink-board",
+    title: "Inkboard",
+    tagline:
+      "Pen-and-touch studio calendar for a large wall screen — pressure ink, icon stamps, labels, and optional family sync.",
+    description: `Inkboard is a month calendar built for a Windows studio touchscreen with a pen. Pressure-aware ink lands on any day; fingers stamp icons or place text labels. Auto mode (the default) keeps the pen drawing while touch places the selected icon.
+
+Public wall use saves in the browser on that device. Family sync uses Cloudflare Access email OTP and shared boards in D1 so everyone sees the same month across devices. Export PDF, backup, year zoom, and erase tools round out day-to-day studio use.`,
+    highlights: [
+      {
+        title: "Pen and touch",
+        text: "Auto mode: stylus always inks, finger stamps icons or drops labels on days.",
+      },
+      {
+        title: "Studio wall",
+        text: "Month, day, and year views sized for a large display with sounds and light/dark themes.",
+      },
+      {
+        title: "Family sync",
+        text: "Sign in with Access OTP; admins manage families and member emails in D1.",
+      },
+      {
+        title: "Local-first",
+        text: "Unsigned sessions keep the board in localStorage on that browser.",
+      },
+      {
+        title: "Export",
+        text: "Month PDF export and backup for offline archives.",
+      },
+    ],
+    tags: ["calendar", "touch", "cloudflare-workers", "nextjs", "d1"],
+    status: "live",
+    subdomain: "inkboard",
+    repoUrl: "https://github.com/dwisnowski/inkboard",
+    image: "/projects/ink-board/calendar.jpg",
+  },
+  {
+    slug: "cookie-finder",
+    title: "Cookie Finder",
+    tagline:
+      "Orange Pi Zero 2W thermal camera rig — live heat-seek stream, detection modes, and a Rust pan/tilt daemon.",
+    description: `Cookie Finder captures USB thermal video on an Orange Pi Zero 2W, processes frames for heat signatures in real time, and serves an MJPEG stream plus WebSocket control panel. Modes span heat-seeker highlights, clusters, motion, palettes, thresholding, YOLO, optical flow, and isotherm bands.
+
+A Rust cookie-finder-ctl daemon drives stepper pan/tilt and gamepad input over a Unix socket; the Python web tier stays in charge of the camera pipeline. Optional Wi‑Fi AP mode, mDNS, systemd services, and a Cloudflare Tunnel can expose the panel at cookie-finder.wildideazone.com when the board is online.`,
+    highlights: [
+      {
+        title: "Thermal stream",
+        text: "UVC camera pipeline with live MJPEG and keyboard-driven detection modes.",
+      },
+      {
+        title: "Heat modes",
+        text: "Seeker, cluster, motion, palette, threshold, YOLO, flow, and isotherm overlays.",
+      },
+      {
+        title: "Rust gimbal",
+        text: "cookie-finder-ctl daemon for motors and gamepad control; cross-compiled from a Mac.",
+      },
+      {
+        title: "Field Wi‑Fi",
+        text: "Open AP captive portal when home Wi‑Fi is down; cookie-finder.local over mDNS.",
+      },
+      {
+        title: "Web control",
+        text: "Phone-friendly panel with motor sliders, settings, and connect QR.",
+      },
+    ],
+    tags: ["thermal", "orange-pi", "computer-vision", "rust", "iot"],
+    status: "building",
+    subdomain: "cookie-finder",
+    repoUrl: "https://github.com/dwisnowski/cookie-finder",
+    image: "/projects/cookie-finder/thermal.jpg",
+  },
+  {
+    slug: "spa-icy",
+    title: "spa-icy",
+    tagline: "Pico 2 W pan-tilt laser toy for cats — chase bounds, phone web controls, and MicroPython deploy.",
+    description: `spa-icy aims a laser with two sub-micro servos on a Raspberry Pi Pico 2 W. Firmware wanders the dot inside a play area you calibrate from the built-in web page: tap the floor to aim, set left/right/top/bottom edges, then Start to chase.
+
+Optional PCA9685 PWM driver or direct GPIO servos; laser switched via a transistor (never power servos from the Pico 3V3). Makefile-driven deploy from macOS or Windows copies src/ over USB with mpremote; preview mode simulates PWM in the browser. Safety first: never aim at eyes, and end play with a real toy or treat.`,
+    highlights: [
+      {
+        title: "Pico 2 W",
+        text: "MicroPython firmware with auto-start chase and LAN-hosted controls.",
+      },
+      {
+        title: "Play bounds",
+        text: "Set edges from the current aim; reset and manual PWM sliders with release.",
+      },
+      {
+        title: "Web UI",
+        text: "Start, stop, toggle laser, and status on a phone-friendly page at the Pico IP.",
+      },
+      {
+        title: "Deploy story",
+        text: "make setup / deploy with venv, UF2 flash, and PORT= overrides for USB serial.",
+      },
+      {
+        title: "Hardware options",
+        text: "GPIO or PCA9685 backends documented in docs/wiring.md.",
+      },
+    ],
+    tags: ["raspberry-pi-pico", "micropython", "servos", "iot", "cats"],
+    status: "building",
+    repoUrl: "https://github.com/dwisnowski/spa-icy",
+    image: "/projects/spa-icy/control.jpg",
+  },
+  {
+    slug: "flypaper",
+    title: "Flypaper",
+    tagline:
+      "Flight wall on Cloudflare Workers — spend an AirLabs request only when you press Scan sky, then map or globe the snapshot.",
+    description: `Flypaper is a React app on Cloudflare Workers that shows airplanes near you only when you choose to spend an API request. Add a free AirLabs key (or a Worker secret), set observer location via GPS, ZIP, or map pin, then Scan sky. Results land on a Leaflet map or a React Three Fiber globe with estimated flight paths, filters, scan stats, RainViewer radar, and a credit gauge for monthly quota.
+
+Scans and paths persist in localStorage so Map and Globe share one snapshot across reloads. LAN QR access opens the current page on a phone without extra requests.`,
+    highlights: [
+      {
+        title: "On-demand scans",
+        text: "Each Scan sky costs one AirLabs pull; refresh uses cache only.",
+      },
+      {
+        title: "Map wall",
+        text: "Leaflet view with radius, paths, aircraft list, and client-side filters.",
+      },
+      {
+        title: "WebGL globe",
+        text: "Shared store drives a 3D Earth view with paths, particles, and radar overlay.",
+      },
+      {
+        title: "Observer location",
+        text: "GPS, postal lookup, or press-and-hold pin; HOME_LAT/LON Worker fallback.",
+      },
+      {
+        title: "Credits & radar",
+        text: "Monthly gauge plus optional RainViewer precipitation layers.",
+      },
+    ],
+    tags: ["aviation", "maps", "webgl", "cloudflare-workers", "react"],
+    status: "building",
+    subdomain: "flypaper",
+    repoUrl: "https://github.com/dwisnowski/Flypaper",
+    image: "/projects/flypaper/map.jpg",
+  },
 ];
 
 export function projectUrl(project: Project): string | undefined {
