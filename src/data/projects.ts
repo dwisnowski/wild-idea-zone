@@ -104,7 +104,6 @@ The admin side covers access roles (admin, coach, and family viewers or editors,
     subdomain: "hypersync",
     repoUrl: "https://github.com/dwisnowski/HyperSync",
     image: "/projects/hypersync/base-timing.png",
-    featured: true,
   },
   {
     slug: "morse-code-trainer",
@@ -176,7 +175,6 @@ Climb the tournament ladder or take a quick race, and spend the microchips you e
     subdomain: "boing",
     repoUrl: "https://github.com/dwisnowski/boing-boing",
     image: "/projects/boing-boing/race.jpg",
-    featured: true,
   },
   {
     slug: "kernelchaos",
@@ -210,7 +208,7 @@ Chaos scoring piles on bonuses for length, winding or straight paths, unique fin
       },
     ],
     tags: ["games", "multiplayer", "web", "family"],
-    status: "building",
+    status: "live",
     subdomain: "kernelchaos",
     repoUrl: "https://github.com/dwisnowski/KernelChaos",
     image: "/projects/kernelchaos/lobby.jpg",
@@ -219,6 +217,7 @@ Chaos scoring piles on bonuses for length, winding or straight paths, unique fin
       "/projects/kernelchaos/tv-play.jpg",
       "/projects/kernelchaos/tv-results.jpg",
     ],
+    featured: true,
   },
   {
     slug: "music-mind",
@@ -299,7 +298,6 @@ The hardware path covers multi-spot HC-SR04 sensing, captive-portal Wi-Fi setup,
     subdomain: "perfectpark",
     repoUrl: "https://github.com/dwisnowski/PerfectPark",
     image: "/projects/perfectpark/guide.jpg",
-    featured: true,
   },
   {
     slug: "multiball-manor",
@@ -327,7 +325,6 @@ Play in Chrome or Edge with keyboard or a standard USB gamepad. The collection g
     status: "building",
     subdomain: "multiball",
     repoUrl: "https://github.com/dwisnowski/Multiball-Manor",
-    featured: true,
   },
 ];
 
